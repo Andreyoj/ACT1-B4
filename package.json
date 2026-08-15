@@ -10,7 +10,7 @@
     "serve:ssr:primer_proyecto_angular": "node dist/primer_proyecto_angular/server/server.mjs"
   },
   "private": true,
-  "packageManager": "npm@11.17.0",
+  "packageManager": "pnpm@11.14.0",
   "dependencies": {
     "@angular/common": "^22.1.0",
     "@angular/compiler": "^22.1.0",

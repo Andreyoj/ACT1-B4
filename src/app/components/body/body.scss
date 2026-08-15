@@ -1,0 +1,23 @@
+.body-container {
+  padding: 20px;
+  font-family: sans-serif;
+  text-align: left;
+  color: #333;
+
+  h2 {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  p {
+    margin-bottom: 20px;
+  }
+
+  .hero-image {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    display: block;
+    margin-top: 15px;
+  }
+}

@@ -1,0 +1,23 @@
+.footer-container {
+  padding: 20px;
+  border-top: 1px solid #eee;
+  margin-top: 30px;
+  font-family: sans-serif;
+  text-align: left;
+  color: #777;
+
+  .company-title {
+    font-weight: bold;
+    margin: 0;
+    color: #444;
+  }
+
+  p {
+    margin: 3px 0;
+  }
+
+  .copyright {
+    font-size: 12px;
+    margin: 0;
+  }
+}
